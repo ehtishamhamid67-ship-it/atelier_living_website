@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Living — Luxury Interior Design & Curated Furniture",
+  "description": "Contemporary luxury interiors, curated solid-wood and stone furniture, and bespoke residential design services by Atelier Living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
